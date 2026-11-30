@@ -370,7 +370,7 @@
 
     <div class="section-divider-h relative z-10"></div>
 
-    <!-- 6. Gallery (초기 3x3 9장 노출 + 버튼 클릭 시 20장 전체 확장) -->
+    <!-- 6. Gallery (초기 3x3 9장 노출 + 버튼 클릭 시 19장 전체 확장) -->
     <section class="py-12 px-4 mb-10 text-center relative z-10">
         <h2 class="cursive-title mb-8">Gallery</h2>
         
@@ -388,7 +388,7 @@
             <img src="images/gallery8.jpg" class="gallery-img w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 8">
             <img src="images/gallery9.jpg" class="gallery-img w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 9">
 
-            <!-- 숨겨진 추가 11장 (10~20번) -->
+            <!-- 숨겨진 추가 10장 (10~19번) -->
             <img src="images/gallery10.jpg" class="gallery-img extra-gallery-img hidden w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 10">
             <img src="images/gallery11.jpg" class="gallery-img extra-gallery-img hidden w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 11">
             <img src="images/gallery12.jpg" class="gallery-img extra-gallery-img hidden w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 12">
@@ -402,12 +402,11 @@
             <img src="images/gallery18.jpg" class="gallery-img extra-gallery-img hidden w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 18">
             
             <img src="images/gallery19.jpg" class="gallery-img extra-gallery-img hidden w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 19">
-            <img src="images/gallery20.jpg" class="gallery-img extra-gallery-img hidden w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 20">
         </div>
 
         <!-- 갤러리 더보기 버튼 -->
         <button id="gallery-more-btn" type="button" class="mt-6 w-full py-3.5 bg-white/90 border border-[var(--accent-light)] rounded-xl text-sm font-medium text-[var(--text-main)] flex items-center justify-center gap-1.5 hover:bg-[var(--accent-light)]/40 transition shadow-sm">
-            <span>사진 더보기 (9/20)</span>
+            <span>사진 더보기 (9/19)</span>
             <i class="ph ph-caret-down text-[var(--text-light)]"></i>
         </button>
     </section>
@@ -469,7 +468,7 @@
     <div id="gallery-modal" class="fixed inset-0 z-[100] hidden bg-black/95 flex-col items-center justify-center opacity-0 transition-opacity duration-300">
         
         <div id="modal-counter" class="absolute top-5 left-5 text-white/80 text-sm tracking-widest z-[110]">
-            1 / 20
+            1 / 19
         </div>
 
         <button id="modal-close" class="absolute top-4 right-4 text-white text-4xl hover:text-gray-300 z-[110] w-12 h-12 flex items-center justify-center">
@@ -542,7 +541,7 @@
             if (isGalleryExpanded) {
                 galleryMoreBtn.innerHTML = `<span>사진 접기</span><i class="ph ph-caret-up text-[var(--text-light)]"></i>`;
             } else {
-                galleryMoreBtn.innerHTML = `<span>사진 더보기 (9/20)</span><i class="ph ph-caret-down text-[var(--text-light)]"></i>`;
+                galleryMoreBtn.innerHTML = `<span>사진 더보기 (9/19)</span><i class="ph ph-caret-down text-[var(--text-light)]"></i>`;
             }
         });
 
