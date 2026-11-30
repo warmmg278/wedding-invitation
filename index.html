@@ -61,24 +61,12 @@
             position: relative;
         }
 
-        /* 섹션 구분선 스타일 추가 */
         .section-divider-h {
             width: 40px;
             height: 1px;
             background-color: var(--accent);
             margin: 0 auto;
             opacity: 0.5;
-        }
-
-        .reveal {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-        }
-
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
         }
 
         .calendar-grid {
@@ -152,12 +140,12 @@
             <div class="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-black/20 to-transparent"></div>
             <div class="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-[#FDFCF9] via-[#FDFCF9]/80 to-transparent"></div>
             
-            <div class="absolute top-12 inset-x-0 text-center z-10 reveal active">
+            <div class="absolute top-12 inset-x-0 text-center z-10">
                 <h2 class="font-['Great_Vibes'] text-4xl text-white drop-shadow-md tracking-wider">Wedding Day</h2>
             </div>
         </div>
         
-        <div class="z-10 text-center w-full mt-4 px-6 reveal active relative">
+        <div class="z-10 text-center w-full mt-4 px-6 relative">
             <p class="text-[0.95rem] font-bold text-[var(--accent)] mb-3 tracking-widest">저희 결혼합니다!</p>
             <h1 class="text-[1.7rem] myeongjo mb-5 tracking-wider text-[var(--text-main)]">
                 이현권 <span class="text-xl mx-2 text-[var(--accent)]">&</span> 박지윤
@@ -170,7 +158,7 @@
     </section>
 
     <!-- 2. Greeting & Person Info -->
-    <section class="py-12 px-8 text-center reveal relative z-10">
+    <section class="py-12 px-8 text-center relative z-10">
         <h2 class="cursive-title">Invitation</h2>
         <p class="text-[0.95rem] leading-relaxed mb-12 mt-6">
             서로가 마주보며 다져온 사랑을<br>
@@ -195,10 +183,10 @@
         </div>
     </section>
 
-    <div class="section-divider-h reveal relative z-10"></div>
+    <div class="section-divider-h relative z-10"></div>
 
     <!-- 3. Date & Timer -->
-    <section class="py-12 px-8 text-center reveal relative z-10">
+    <section class="py-12 px-8 text-center relative z-10">
         <h2 class="cursive-title">Date</h2>
         <p class="text-[1.1rem] myeongjo mb-2 mt-4 text-[var(--text-main)]">2027. 02. 20</p>
         <p class="text-sm text-[var(--text-light)] mb-10">토요일 오후 4시 50분</p>
@@ -248,10 +236,10 @@
         </div>
     </section>
 
-    <div class="section-divider-h reveal relative z-10"></div>
+    <div class="section-divider-h relative z-10"></div>
 
     <!-- 4. Location -->
-    <section class="py-12 px-6 reveal relative z-10">
+    <section class="py-12 px-6 relative z-10">
         <div class="text-center">
             <h2 class="cursive-title">Directions</h2>
         </div>
@@ -308,10 +296,10 @@
         </div>
     </section>
 
-    <div class="section-divider-h reveal relative z-10"></div>
+    <div class="section-divider-h relative z-10"></div>
 
     <!-- 5. Bank Accounts (Registry) -->
-    <section class="py-12 px-6 reveal relative z-10">
+    <section class="py-12 px-6 relative z-10">
         <div class="text-center">
             <h2 class="cursive-title">Registry</h2>
             <p class="text-center text-sm mb-10 text-[var(--text-light)] leading-relaxed mt-4">
@@ -319,7 +307,6 @@
             </p>
         </div>
 
-        <!-- 신랑측 계좌번호 수정 완료 -->
         <details class="group bg-white/90 backdrop-blur-sm rounded-2xl shadow-sm border border-[var(--accent-light)] overflow-hidden">
             <summary class="p-5 flex justify-between items-center cursor-pointer font-bold select-none">
                 신랑측 마음 전하실 곳
@@ -350,7 +337,6 @@
             </div>
         </details>
 
-        <!-- 신부측 계좌번호 (상단 여백 mt-3 추가) -->
         <details class="group mt-3 bg-white/90 backdrop-blur-sm rounded-2xl shadow-sm border border-[var(--accent-light)] overflow-hidden">
             <summary class="p-5 flex justify-between items-center cursor-pointer font-bold select-none">
                 신부측 마음 전하실 곳
@@ -382,10 +368,10 @@
         </details>
     </section>
 
-    <div class="section-divider-h reveal relative z-10"></div>
+    <div class="section-divider-h relative z-10"></div>
 
     <!-- 6. Gallery (초기 3x3 9장 노출 + 버튼 클릭 시 20장 전체 확장) -->
-    <section class="py-12 px-4 reveal mb-10 text-center relative z-10">
+    <section class="py-12 px-4 mb-10 text-center relative z-10">
         <h2 class="cursive-title mb-8">Gallery</h2>
         
         <div id="gallery-grid" class="grid grid-cols-3 gap-[4px]">
@@ -394,4 +380,300 @@
             <img src="images/gallery2.jpg" class="gallery-img w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 2">
             <img src="images/gallery3.jpg" class="gallery-img w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 3">
             
-            <img src="images/gallery4.jpg" class="gallery-img w-full h-full object-cover aspect-
+            <img src="images/gallery4.jpg" class="gallery-img w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 4">
+            <img src="images/gallery5.jpg" class="gallery-img w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 5">
+            <img src="images/gallery6.jpg" class="gallery-img w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 6">
+            
+            <img src="images/gallery7.jpg" class="gallery-img w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 7">
+            <img src="images/gallery8.jpg" class="gallery-img w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 8">
+            <img src="images/gallery9.jpg" class="gallery-img w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 9">
+
+            <!-- 숨겨진 추가 11장 (10~20번) -->
+            <img src="images/gallery10.jpg" class="gallery-img extra-gallery-img hidden w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 10">
+            <img src="images/gallery11.jpg" class="gallery-img extra-gallery-img hidden w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 11">
+            <img src="images/gallery12.jpg" class="gallery-img extra-gallery-img hidden w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 12">
+            
+            <img src="images/gallery13.jpg" class="gallery-img extra-gallery-img hidden w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 13">
+            <img src="images/gallery14.jpg" class="gallery-img extra-gallery-img hidden w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 14">
+            <img src="images/gallery15.jpg" class="gallery-img extra-gallery-img hidden w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 15">
+            
+            <img src="images/gallery16.jpg" class="gallery-img extra-gallery-img hidden w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 16">
+            <img src="images/gallery17.jpg" class="gallery-img extra-gallery-img hidden w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 17">
+            <img src="images/gallery18.jpg" class="gallery-img extra-gallery-img hidden w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 18">
+            
+            <img src="images/gallery19.jpg" class="gallery-img extra-gallery-img hidden w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 19">
+            <img src="images/gallery20.jpg" class="gallery-img extra-gallery-img hidden w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 20">
+        </div>
+
+        <!-- 갤러리 더보기 버튼 -->
+        <button id="gallery-more-btn" type="button" class="mt-6 w-full py-3.5 bg-white/90 border border-[var(--accent-light)] rounded-xl text-sm font-medium text-[var(--text-main)] flex items-center justify-center gap-1.5 hover:bg-[var(--accent-light)]/40 transition shadow-sm">
+            <span>사진 더보기 (9/20)</span>
+            <i class="ph ph-caret-down text-[var(--text-light)]"></i>
+        </button>
+    </section>
+
+    <!-- 카카오톡 공유하기 버튼 영역 -->
+    <section class="py-10 px-4 text-center">
+        <button id="kakao-share-btn" type="button" class="bg-[#FEE500] text-[#000000] px-6 py-3 rounded-full text-sm font-bold shadow-sm inline-flex items-center gap-2 hover:bg-[#F4DC00] transition">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/KakaoTalk_logo.svg" alt="Kakao" class="w-4 h-4">
+            카카오톡으로 청첩장 보내기
+        </button>
+    </section>
+
+    <!-- 카카오 SDK 스크립트 -->
+    <script src="https://t1.kakaocdn.net/kakao_js_sdk/2.6.0/kakao.min.js"></script>
+    <script>
+        try {
+            if (!Kakao.isInitialized()) {
+                Kakao.init('9643d5609c04b167e527b59fb88cb74c');
+            }
+        } catch (e) {
+            console.error("Kakao init error:", e);
+        }
+
+        document.getElementById('kakao-share-btn').addEventListener('click', function() {
+            Kakao.Share.sendDefault({
+                objectType: 'feed',
+                content: {
+                    title: '이현권 ♥ 박지윤 결혼합니다.',
+                    description: '27년 2월 20일 토요일 오후 4시 50분\n광명무역센터 3층',
+                    imageUrl: 'https://warmmg278.github.io/wedding-invitation/images/main.jpg',
+                    link: {
+                        mobileWebUrl: 'https://warmmg278.github.io/wedding-invitation/',
+                        webUrl: 'https://warmmg278.github.io/wedding-invitation/',
+                    },
+                },
+                buttons: [
+                    {
+                        title: '청첩장 보기',
+                        link: {
+                            mobileWebUrl: 'https://warmmg278.github.io/wedding-invitation/',
+                            webUrl: 'https://warmmg278.github.io/wedding-invitation/',
+                        },
+                    }
+                ],
+            });
+        });
+    </script>
+    
+    <!-- Footer -->
+    <footer class="py-12 bg-[var(--accent-light)]/40 border-t border-[var(--accent-light)] text-center text-sm text-[var(--text-light)] relative z-10">
+        <p>Created for Hyeongwon & Jiyoon</p>
+        <p class="mt-2 text-xs opacity-70">© 2027 Wedding Invitation</p>
+    </footer>
+
+    <!-- Custom Toast Element -->
+    <div id="toast">복사되었습니다.</div>
+    
+    <!-- Gallery Modal -->
+    <div id="gallery-modal" class="fixed inset-0 z-[100] hidden bg-black/95 flex-col items-center justify-center opacity-0 transition-opacity duration-300">
+        
+        <div id="modal-counter" class="absolute top-5 left-5 text-white/80 text-sm tracking-widest z-[110]">
+            1 / 20
+        </div>
+
+        <button id="modal-close" class="absolute top-4 right-4 text-white text-4xl hover:text-gray-300 z-[110] w-12 h-12 flex items-center justify-center">
+            &times;
+        </button>
+        
+        <button id="modal-prev" class="absolute left-2 top-1/2 -translate-y-1/2 text-white/60 hover:text-white z-[110] p-4 text-5xl">
+            &#8249;
+        </button>
+        
+        <button id="modal-next" class="absolute right-2 top-1/2 -translate-y-1/2 text-white/60 hover:text-white z-[110] p-4 text-5xl">
+            &#8250;
+        </button>
+
+        <div class="w-full h-full flex items-center justify-center p-4 relative">
+            <img id="modal-img" src="" class="max-w-full max-h-[85vh] object-contain rounded-sm select-none" alt="Enlarged Photo">
+        </div>
+    </div>
+
+</div>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        
+        // 1. Countdown Timer
+        const weddingDate = new Date("February 20, 2027 16:50:00").getTime();
+
+        function updateTimer() {
+            const now = new Date().getTime();
+            const distance = weddingDate - now;
+
+            if (distance < 0) {
+                clearInterval(timerInterval);
+                document.getElementById("days").innerText = "00";
+                document.getElementById("hours").innerText = "00";
+                document.getElementById("minutes").innerText = "00";
+                document.getElementById("seconds").innerText = "00";
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerText = days < 10 ? "0" + days : days;
+            document.getElementById("hours").innerText = hours < 10 ? "0" + hours : hours;
+            document.getElementById("minutes").innerText = minutes < 10 ? "0" + minutes : minutes;
+            document.getElementById("seconds").innerText = seconds < 10 ? "0" + seconds : seconds;
+        }
+
+        updateTimer();
+        const timerInterval = setInterval(updateTimer, 1000);
+        
+        // 2. Gallery More Button & Modal Logic
+        const galleryMoreBtn = document.getElementById('gallery-more-btn');
+        const extraImages = document.querySelectorAll('.extra-gallery-img');
+        let isGalleryExpanded = false;
+
+        galleryMoreBtn.addEventListener('click', () => {
+            isGalleryExpanded = !isGalleryExpanded;
+            extraImages.forEach(img => {
+                if (isGalleryExpanded) {
+                    img.classList.remove('hidden');
+                } else {
+                    img.classList.add('hidden');
+                }
+            });
+
+            if (isGalleryExpanded) {
+                galleryMoreBtn.innerHTML = `<span>사진 접기</span><i class="ph ph-caret-up text-[var(--text-light)]"></i>`;
+            } else {
+                galleryMoreBtn.innerHTML = `<span>사진 더보기 (9/20)</span><i class="ph ph-caret-down text-[var(--text-light)]"></i>`;
+            }
+        });
+
+        const modal = document.getElementById('gallery-modal');
+        const modalImg = document.getElementById('modal-img');
+        const modalCounter = document.getElementById('modal-counter');
+        const btnPrev = document.getElementById('modal-prev');
+        const btnNext = document.getElementById('modal-next');
+        const btnClose = document.getElementById('modal-close');
+        
+        const galleryImages = Array.from(document.querySelectorAll('.gallery-img'));
+        let currentIndex = 0;
+        
+        function updateModalImage(index) {
+            modalImg.style.opacity = '0'; 
+            modalCounter.innerText = `${index + 1} / ${galleryImages.length}`;
+            setTimeout(() => {
+                modalImg.src = galleryImages[index].src;
+                modalImg.style.opacity = '1'; 
+            }, 150);
+        }
+
+        galleryImages.forEach((img, index) => {
+            img.addEventListener('click', () => {
+                currentIndex = index;
+                modalImg.src = galleryImages[currentIndex].src; 
+                modalCounter.innerText = `${currentIndex + 1} / ${galleryImages.length}`;
+                
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                document.body.classList.add('prevent-scroll'); 
+                
+                setTimeout(() => {
+                    modal.classList.remove('opacity-0');
+                }, 10);
+            });
+        });
+
+        btnPrev.addEventListener('click', (e) => {
+            e.stopPropagation(); 
+            currentIndex = (currentIndex === 0) ? galleryImages.length - 1 : currentIndex - 1;
+            updateModalImage(currentIndex);
+        });
+
+        btnNext.addEventListener('click', (e) => {
+            e.stopPropagation(); 
+            currentIndex = (currentIndex === galleryImages.length - 1) ? 0 : currentIndex + 1;
+            updateModalImage(currentIndex);
+        });
+
+        function closeModal(e) {
+            if (e.target === modalImg || e.target === btnPrev || e.target === btnNext) return;
+            
+            modal.classList.add('opacity-0');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                document.body.classList.remove('prevent-scroll');
+            }, 300); 
+        }
+
+        modal.addEventListener('click', closeModal);
+        btnClose.addEventListener('click', closeModal);
+
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        modal.addEventListener('touchstart', (e) => {
+            touchStartX = e.changedTouches[0].screenX;
+        }, { passive: true });
+
+        modal.addEventListener('touchend', (e) => {
+            touchEndX = e.changedTouches[0].screenX;
+            handleSwipe();
+        }, { passive: true });
+
+        function handleSwipe() {
+            const swipeThreshold = 50; 
+            if (touchStartX - touchEndX > swipeThreshold) {
+                btnNext.click();
+            } else if (touchEndX - touchStartX > swipeThreshold) {
+                btnPrev.click();
+            }
+        }
+    });
+
+    // 3. Copy to Clipboard & Toast Logic
+    function showToast(message) {
+        const toast = document.getElementById("toast");
+        toast.innerText = message;
+        toast.classList.add("show");
+        
+        setTimeout(function(){ 
+            toast.classList.remove("show"); 
+        }, 3000);
+    }
+
+    function copyToClipboard(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(text).then(() => {
+                showToast("계좌번호가 복사되었습니다.");
+            }).catch(() => {
+                fallbackCopyTextToClipboard(text);
+            });
+        } else {
+            fallbackCopyTextToClipboard(text);
+        }
+    }
+
+    function fallbackCopyTextToClipboard(text) {
+        const textArea = document.createElement("textarea");
+        textArea.value = text;
+        textArea.style.position = "fixed";
+        textArea.style.opacity = "0";
+        document.body.appendChild(textArea);
+        textArea.focus();
+        textArea.select();
+
+        try {
+            const successful = document.execCommand('copy');
+            if(successful) {
+                showToast("계좌번호가 복사되었습니다.");
+            } else {
+                showToast("복사에 실패했습니다. 번호를 길게 눌러 복사해주세요.");
+            }
+        } catch (err) {
+            showToast("이 브라우저에서는 복사 기능을 지원하지 않습니다.");
+        }
+        document.body.removeChild(textArea);
+    }
+</script>
+
+</body>
+</html>
