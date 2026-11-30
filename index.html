@@ -24,7 +24,6 @@
 
     <style>
         :root {
-            /* exam2.jpg 기반의 은은한 세이지 그린 & 아이보리 톤 */
             --bg-color: #FDFCF9; 
             --text-main: #4C5749; 
             --text-light: #83907F;
@@ -33,7 +32,6 @@
         }
 
         body {
-            /* 바깥 배경색을 연두빛으로 설정 */
             background-color: #E6EAE4;
             font-family: 'Gowun Dodum', sans-serif;
             color: var(--text-main);
@@ -44,7 +42,6 @@
             font-family: 'Nanum Myeongjo', serif;
         }
 
-        /* 80% 사이즈로 줄인 영문 필기체 소제목 */
         .cursive-title {
             font-family: 'Great Vibes', cursive;
             font-size: clamp(2.8rem, 11.2vw, 4rem);
@@ -62,6 +59,15 @@
             box-shadow: 0 0 20px rgba(0,0,0,0.05);
             overflow-x: hidden;
             position: relative;
+        }
+
+        /* 섹션 구분선 스타일 추가 */
+        .section-divider-h {
+            width: 40px;
+            height: 1px;
+            background-color: var(--accent);
+            margin: 0 auto;
+            opacity: 0.5;
         }
 
         .reveal {
@@ -118,12 +124,10 @@
             overflow: hidden;
         }
 
-        /* 갤러리 스와이프 시 부드러운 전환 효과 */
         #modal-img {
             transition: opacity 0.2s ease-in-out;
         }
         
-        /* 갤러리 스와이프를 위한 터치 영역 설정 */
         #gallery-modal {
             touch-action: pan-y;
         }
@@ -141,25 +145,18 @@
 
     <!-- 1. Top Section (Hero) -->
     <section class="w-full flex flex-col items-center mb-12 relative">
-        
-        <!-- Main Image Container -->
         <div class="w-full h-[65vh] relative overflow-hidden">
             <img src="images/main.jpg" alt="Main Wedding Photo" class="w-full h-full object-cover" />
             
-            <!-- 상단 그라데이션 (Wedding Day 텍스트 가독성 확보) -->
             <div class="absolute inset-0 bg-black/10"></div>
             <div class="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-black/20 to-transparent"></div>
-            
-            <!-- 하단 그라데이션 (배경색인 #FDFCF9과 자연스럽게 이어지도록 페이드 아웃) -->
             <div class="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-[#FDFCF9] via-[#FDFCF9]/80 to-transparent"></div>
             
-            <!-- Top Text: Wedding Day (사진 위) -->
             <div class="absolute top-12 inset-x-0 text-center z-10 reveal active">
                 <h2 class="font-['Great_Vibes'] text-4xl text-white drop-shadow-md tracking-wider">Wedding Day</h2>
             </div>
         </div>
         
-        <!-- Bottom Text (사진 바깥 아래에 위치 - 겹치지 않음) -->
         <div class="z-10 text-center w-full mt-4 px-6 reveal active relative">
             <p class="text-[0.95rem] font-bold text-[var(--accent)] mb-3 tracking-widest">저희 결혼합니다!</p>
             <h1 class="text-[1.7rem] myeongjo mb-5 tracking-wider text-[var(--text-main)]">
@@ -170,7 +167,6 @@
                 광명무역센터 3층
             </p>
         </div>
-        
     </section>
 
     <!-- 2. Greeting & Person Info -->
@@ -185,7 +181,6 @@
             축복해 주시면 감사하겠습니다.
         </p>
 
-        <!-- Names UI -->
         <div class="flex flex-col gap-6 text-[1.05rem]">
             <div class="flex justify-center items-center whitespace-nowrap">
                 <div class="font-medium">이치호 · 정순단</div>
@@ -208,7 +203,6 @@
         <p class="text-[1.1rem] myeongjo mb-2 mt-4 text-[var(--text-main)]">2027. 02. 20</p>
         <p class="text-sm text-[var(--text-light)] mb-10">토요일 오후 4시 50분</p>
 
-        <!-- Calendar -->
         <div class="bg-white/80 backdrop-blur-sm p-6 rounded-2xl shadow-sm border border-[var(--accent-light)] mb-10 mx-auto max-w-[280px]">
             <div class="calendar-grid calendar-header">
                 <div class="text-red-400">일</div><div>월</div><div>화</div><div>수</div><div>목</div><div>금</div><div>토</div>
@@ -218,7 +212,6 @@
                 <div class="text-red-400">7</div><div>8</div><div>9</div><div>10</div><div>11</div><div>12</div><div>13</div>
                 <div class="text-red-400">14</div><div>15</div><div>16</div><div>17</div><div>18</div><div>19</div>
                 
-                <!-- 20일 하트 마킹 -->
                 <div class="relative flex items-center justify-center">
                     <svg class="absolute w-8 h-8 text-[var(--accent)] z-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><path fill="currentColor" d="M240,98a57.63,57.63,0,0,1-17,41L133.7,229.62a11.84,11.84,0,0,1-15.41,0L29,139a57.63,57.63,0,0,1-17-41A58.14,58.14,0,0,1,70,40c16.94,0,32.65,9,42,24,9.35-15,25.06-24,42-24A58.14,58.14,0,0,1,240,98Z"></path></svg>
                     <span class="relative z-10 text-white font-bold text-sm">20</span>
@@ -229,7 +222,6 @@
             </div>
         </div>
 
-        <!-- Countdown Timer -->
         <div class="bg-[var(--accent-light)]/40 border border-[var(--accent-light)] rounded-2xl py-6 px-4">
             <p class="text-sm mb-4 text-[var(--text-light)]">예식일까지</p>
             <div class="flex justify-center items-end gap-3 text-[var(--text-main)]">
@@ -281,7 +273,6 @@
                 카카오맵
             </a>
             <a href="https://map.naver.com/p/search/광명무역센터" target="_blank" class="flex-1 bg-[#03C75A] text-white py-3.5 rounded-xl text-sm font-bold flex items-center justify-center gap-2 transition hover:bg-[#02B350] shadow-sm">
-                <!-- 네이버 N 심볼 SVG (외부 링크 없이 영구적으로 깨지지 않음) -->
                 <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path d="M16.273 12.845 7.37 0H0v24h7.727V11.155L16.63 24H24V0h-7.727z"/>
                 </svg>
@@ -328,7 +319,8 @@
             </p>
         </div>
 
-         <details class="group bg-white/90 backdrop-blur-sm rounded-2xl shadow-sm border border-[var(--accent-light)] overflow-hidden">
+        <!-- 신랑측 계좌번호 수정 완료 -->
+        <details class="group bg-white/90 backdrop-blur-sm rounded-2xl shadow-sm border border-[var(--accent-light)] overflow-hidden">
             <summary class="p-5 flex justify-between items-center cursor-pointer font-bold select-none">
                 신랑측 마음 전하실 곳
                 <i class="ph ph-caret-down transition-transform group-open:rotate-180 text-[var(--text-light)]"></i>
@@ -339,26 +331,27 @@
                         <p class="text-[0.95rem] font-bold">토스뱅크 1000-1347-2979</p>
                         <p class="text-[0.8rem] text-[var(--text-light)] mt-1">예금주 : 이현권</p>
                     </div>
-                    <button onclick="copyToClipboard('30604241202017')" class="text-xs bg-white border border-[var(--accent)] px-4 py-2 rounded-lg hover:bg-[var(--accent-light)] transition shadow-sm">복사</button>
+                    <button onclick="copyToClipboard('100013472979')" class="text-xs bg-white border border-[var(--accent)] px-4 py-2 rounded-lg hover:bg-[var(--accent-light)] transition shadow-sm">복사</button>
                 </div>
                 <div class="flex justify-between items-center border-t border-[var(--accent-light)]/50 pt-4">
                     <div>
                         <p class="text-[0.95rem] font-bold">대구은행 508-10-157822-9</p>
                         <p class="text-[0.8rem] text-[var(--text-light)] mt-1">예금주 : 이치호 (혼주)</p>
                     </div>
-                    <button onclick="copyToClipboard('073211020724')" class="text-xs bg-white border border-[var(--accent)] px-4 py-2 rounded-lg hover:bg-[var(--accent-light)] transition shadow-sm">복사</button>
+                    <button onclick="copyToClipboard('508101578229')" class="text-xs bg-white border border-[var(--accent)] px-4 py-2 rounded-lg hover:bg-[var(--accent-light)] transition shadow-sm">복사</button>
                 </div>
                 <div class="flex justify-between items-center border-t border-[var(--accent-light)]/50 pt-4">
                     <div>
                         <p class="text-[0.95rem] font-bold">대구은행 508-10-157822-9</p>
                         <p class="text-[0.8rem] text-[var(--text-light)] mt-1">예금주 : 정순단 (혼주)</p>
                     </div>
-                    <button onclick="copyToClipboard('110415447928')" class="text-xs bg-white border border-[var(--accent)] px-4 py-2 rounded-lg hover:bg-[var(--accent-light)] transition shadow-sm">복사</button>
+                    <button onclick="copyToClipboard('508101578229')" class="text-xs bg-white border border-[var(--accent)] px-4 py-2 rounded-lg hover:bg-[var(--accent-light)] transition shadow-sm">복사</button>
                 </div>
             </div>
         </details>
 
-        <details class="group bg-white/90 backdrop-blur-sm rounded-2xl shadow-sm border border-[var(--accent-light)] overflow-hidden">
+        <!-- 신부측 계좌번호 (상단 여백 mt-3 추가) -->
+        <details class="group mt-3 bg-white/90 backdrop-blur-sm rounded-2xl shadow-sm border border-[var(--accent-light)] overflow-hidden">
             <summary class="p-5 flex justify-between items-center cursor-pointer font-bold select-none">
                 신부측 마음 전하실 곳
                 <i class="ph ph-caret-down transition-transform group-open:rotate-180 text-[var(--text-light)]"></i>
@@ -391,267 +384,14 @@
 
     <div class="section-divider-h reveal relative z-10"></div>
 
-    <!-- 6. Gallery -->
+    <!-- 6. Gallery (초기 3x3 9장 노출 + 버튼 클릭 시 20장 전체 확장) -->
     <section class="py-12 px-4 reveal mb-10 text-center relative z-10">
         <h2 class="cursive-title mb-8">Gallery</h2>
         
-        <div class="grid grid-cols-3 gap-[4px]">
+        <div id="gallery-grid" class="grid grid-cols-3 gap-[4px]">
+            <!-- 초기 노출 9장 (3x3) -->
             <img src="images/gallery1.jpg" class="gallery-img w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 1">
             <img src="images/gallery2.jpg" class="gallery-img w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 2">
             <img src="images/gallery3.jpg" class="gallery-img w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 3">
             
-            <img src="images/gallery4.jpg" class="gallery-img w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 4">
-            <img src="images/gallery5.jpg" class="gallery-img w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 5">
-            <img src="images/gallery6.jpg" class="gallery-img w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 6">
-            
-            <img src="images/gallery7.jpg" class="gallery-img w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 7">
-            <img src="images/gallery8.jpg" class="gallery-img w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 8">
-            <img src="images/gallery9.jpg" class="gallery-img w-full h-full object-cover aspect-square bg-gray-100 cursor-pointer hover:opacity-90 transition" alt="Gallery 9">
-        </div>
-    </section>
-
-   <!-- 카카오톡 공유하기 버튼 영역 -->
-    <section class="py-10 px-4 text-center">
-        <button id="kakao-share-btn" type="button" class="bg-[#FEE500] text-[#000000] px-6 py-3 rounded-full text-sm font-bold shadow-sm inline-flex items-center gap-2 hover:bg-[#F4DC00] transition">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/KakaoTalk_logo.svg" alt="Kakao" class="w-4 h-4">
-            카카오톡으로 청첩장 보내기
-        </button>
-    </section>
-
-    <!-- 카카오 SDK 스크립트 -->
-    <script src="https://t1.kakaocdn.net/kakao_js_sdk/2.6.0/kakao.min.js"></script>
-    <script>
-        // 1. 카카오 초기화 (JavaScript 키 검증)
-        try {
-            if (!Kakao.isInitialized()) {
-                Kakao.init('9643d5609c04b167e527b59fb88cb74c');
-            }
-        } catch (e) {
-            console.error("Kakao init error:", e);
-        }
-
-        // 2. 카카오톡 공유 이벤트 리스너
-        document.getElementById('kakao-share-btn').addEventListener('click', function() {
-            Kakao.Share.sendDefault({
-                objectType: 'feed',
-                content: {
-                    title: '이현권 ♥ 박지윤 결혼합니다.',
-                    description: '27년 2월 20일 토요일 오후 4시 50분\n광명무역센터 3층',
-                    imageUrl: 'https://warmmg278.github.io/wedding-invitation/images/main.jpg',
-                    link: {
-                        mobileWebUrl: 'https://warmmg278.github.io/wedding-invitation/',
-                        webUrl: 'https://warmmg278.github.io/wedding-invitation/',
-                    },
-                },
-                buttons: [
-                    {
-                        title: '청첩장 보기',
-                        link: {
-                            mobileWebUrl: 'https://warmmg278.github.io/wedding-invitation/',
-                            webUrl: 'https://warmmg278.github.io/wedding-invitation/',
-                        },
-                    }
-                ],
-            });
-        });
-    </script>
-    
-    <!-- Footer -->
-    <footer class="py-12 bg-[var(--accent-light)]/40 border-t border-[var(--accent-light)] text-center text-sm text-[var(--text-light)] relative z-10">
-        <p>Created for Hyeongwon & Jiyoon</p>
-        <p class="mt-2 text-xs opacity-70">© 2027 Wedding Invitation</p>
-    </footer>
-
-    <!-- Custom Toast Element -->
-    <div id="toast">복사되었습니다.</div>
-    
-    <!-- Gallery Modal -->
-    <div id="gallery-modal" class="fixed inset-0 z-[100] hidden bg-black/95 flex-col items-center justify-center opacity-0 transition-opacity duration-300">
-        
-        <button id="modal-close" class="absolute top-4 right-4 text-white text-4xl hover:text-gray-300 z-[110] w-12 h-12 flex items-center justify-center">
-            &times;
-        </button>
-        
-        <button id="modal-prev" class="absolute left-2 top-1/2 -translate-y-1/2 text-white/60 hover:text-white z-[110] p-4 text-5xl">
-            &#8249;
-        </button>
-        
-        <button id="modal-next" class="absolute right-2 top-1/2 -translate-y-1/2 text-white/60 hover:text-white z-[110] p-4 text-5xl">
-            &#8250;
-        </button>
-
-        <div class="w-full h-full flex items-center justify-center p-4 relative">
-            <img id="modal-img" src="" class="max-w-full max-h-[85vh] object-contain rounded-sm select-none" alt="Enlarged Photo">
-        </div>
-    </div>
-
-</div>
-
-<script>
-    document.addEventListener("DOMContentLoaded", function() {
-        
-        // 1. Scroll Animation
-        const observerOptions = {
-            root: null,
-            rootMargin: "0px",
-            threshold: 0.15
-        };
-
-        const observer = new IntersectionObserver((entries, observer) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, observerOptions);
-
-        document.querySelectorAll('.reveal').forEach(element => {
-            observer.observe(element);
-        });
-
-        // 2. Countdown Timer
-        const weddingDate = new Date("February 20, 2027 16:50:00").getTime();
-
-        const timerInterval = setInterval(function() {
-            const now = new Date().getTime();
-            const distance = weddingDate - now;
-
-            if (distance < 0) {
-                clearInterval(timerInterval);
-                document.getElementById("days").innerText = "00";
-                document.getElementById("hours").innerText = "00";
-                document.getElementById("minutes").innerText = "00";
-                document.getElementById("seconds").innerText = "00";
-                return;
-            }
-
-            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
-
-            document.getElementById("days").innerText = days < 10 ? "0" + days : days;
-            document.getElementById("hours").innerText = hours < 10 ? "0" + hours : hours;
-            document.getElementById("minutes").innerText = minutes < 10 ? "0" + minutes : minutes;
-            document.getElementById("seconds").innerText = seconds < 10 ? "0" + seconds : seconds;
-        }, 1000);
-        
-        // 3. Gallery Modal Logic
-        const modal = document.getElementById('gallery-modal');
-        const modalImg = document.getElementById('modal-img');
-        const btnPrev = document.getElementById('modal-prev');
-        const btnNext = document.getElementById('modal-next');
-        const btnClose = document.getElementById('modal-close');
-        
-        const galleryImages = Array.from(document.querySelectorAll('.gallery-img'));
-        let currentIndex = 0;
-        
-        function updateModalImage(index) {
-            modalImg.style.opacity = '0'; 
-            setTimeout(() => {
-                modalImg.src = galleryImages[index].src;
-                modalImg.style.opacity = '1'; 
-            }, 150);
-        }
-
-        galleryImages.forEach((img, index) => {
-            img.addEventListener('click', () => {
-                currentIndex = index;
-                modalImg.src = galleryImages[currentIndex].src; 
-                
-                modal.classList.remove('hidden');
-                modal.classList.add('flex');
-                document.body.classList.add('prevent-scroll'); 
-                
-                setTimeout(() => {
-                    modal.classList.remove('opacity-0');
-                }, 10);
-            });
-        });
-
-        btnPrev.addEventListener('click', (e) => {
-            e.stopPropagation(); 
-            currentIndex = (currentIndex === 0) ? galleryImages.length - 1 : currentIndex - 1;
-            updateModalImage(currentIndex);
-        });
-
-        btnNext.addEventListener('click', (e) => {
-            e.stopPropagation(); 
-            currentIndex = (currentIndex === galleryImages.length - 1) ? 0 : currentIndex + 1;
-            updateModalImage(currentIndex);
-        });
-
-        function closeModal(e) {
-            if (e.target === modalImg || e.target === btnPrev || e.target === btnNext) return;
-            
-            modal.classList.add('opacity-0');
-            setTimeout(() => {
-                modal.classList.add('hidden');
-                modal.classList.remove('flex');
-                document.body.classList.remove('prevent-scroll');
-            }, 300); 
-        }
-
-        modal.addEventListener('click', closeModal);
-        btnClose.addEventListener('click', closeModal);
-
-        let touchStartX = 0;
-        let touchEndX = 0;
-
-        modal.addEventListener('touchstart', (e) => {
-            touchStartX = e.changedTouches[0].screenX;
-        }, { passive: true });
-
-        modal.addEventListener('touchend', (e) => {
-            touchEndX = e.changedTouches[0].screenX;
-            handleSwipe();
-        }, { passive: true });
-
-        function handleSwipe() {
-            const swipeThreshold = 50; 
-            if (touchStartX - touchEndX > swipeThreshold) {
-                btnNext.click();
-            } else if (touchEndX - touchStartX > swipeThreshold) {
-                btnPrev.click();
-            }
-        }
-    });
-
-    // 4. Copy to Clipboard & Toast Logic
-    function showToast(message) {
-        const toast = document.getElementById("toast");
-        toast.innerText = message;
-        toast.classList.add("show");
-        
-        setTimeout(function(){ 
-            toast.classList.remove("show"); 
-        }, 3000);
-    }
-
-    function copyToClipboard(text) {
-        const textArea = document.createElement("textarea");
-        textArea.value = text;
-        textArea.style.top = "0";
-        textArea.style.left = "0";
-        textArea.style.position = "fixed";
-        document.body.appendChild(textArea);
-        textArea.focus();
-        textArea.select();
-
-        try {
-            const successful = document.execCommand('copy');
-            if(successful) {
-                showToast("계좌번호가 복사되었습니다.");
-            } else {
-                showToast("복사에 실패했습니다. 다시 시도해주세요.");
-            }
-        } catch (err) {
-            showToast("이 브라우저에서는 복사 기능을 지원하지 않습니다.");
-        }
-        document.body.removeChild(textArea);
-    }
-</script>
-
-</body>
-</html>
+            <img src="images/gallery4.jpg" class="gallery-img w-full h-full object-cover aspect-
